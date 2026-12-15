@@ -1,0 +1,13 @@
+fichier,origine,format,taille_ko,contenu,date
+ansm_thesaurus_2023-09.pdf,France – ANSM,PDF,2781.6,263 pages,2026-11-24 21:33
+who_atc_ddd.csv,International – OMS ATC (copie atcd),CSV,290.9,"7,536 lignes",2026-11-24 21:33
+ddinter_xrefs.json,International – DDInter (références croisées),JSON,159.6,"1,972 enregistrements",2026-11-24 21:33
+drugbank_smiles.csv,International – DrugBank (structures),CSV,122.5,"1,706 lignes",2026-11-24 21:33
+ddinter_downloads_code_A.csv,International – DDInter 2.0,CSV,3210.0,"56,367 lignes",2026-11-24 21:33
+ddinter_downloads_code_B.csv,International – DDInter 2.0,CSV,832.6,"15,140 lignes",2026-11-24 21:33
+ddinter_downloads_code_D.csv,International – DDInter 2.0,CSV,1460.0,"25,681 lignes",2026-11-24 21:33
+ddinter_downloads_code_H.csv,International – DDInter 2.0,CSV,677.1,"11,727 lignes",2026-11-24 21:33
+ddinter_downloads_code_L.csv,International – DDInter 2.0,CSV,3730.8,"65,389 lignes",2026-11-24 21:33
+ddinter_downloads_code_P.csv,International – DDInter 2.0,CSV,304.7,"5,492 lignes",2026-11-24 21:33
+ddinter_downloads_code_R.csv,International – DDInter 2.0,CSV,1721.9,"30,563 lignes",2026-11-24 21:33
+ddinter_downloads_code_V.csv,International – DDInter 2.0,CSV,672.6,"12,024 lignes",2026-11-24 21:33

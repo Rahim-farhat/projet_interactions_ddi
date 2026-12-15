@@ -1,0 +1,9 @@
+{
+  "version_thesaurus_ansm": "voir notebook 02",
+  "paires_etiquetees": 154369,
+  "paires_negatives": 77184,
+  "medicaments_avec_caracteristiques": 1233,
+  "kappa_ansm_ddinter": 0.264,
+  "lignes_matrice": 158451,
+  "colonnes_matrice": 3402
+}

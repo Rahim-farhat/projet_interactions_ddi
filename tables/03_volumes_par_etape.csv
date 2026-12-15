@@ -1,0 +1,12 @@
+étape,lignes
+DDInter : lignes brutes (8 fichiers),222383
+DDInter : paires uniques,160235
+DDInter : paires avec un niveau connu,130422
+ANSM : interactions (lignes « + »),3216
+ANSM : paires de substances (noms français),42330
+ANSM : paires en noms internationaux,42269
+Paires étiquetées (ANSM + DDInter),154369
+Paires « aucune » tirées,77184
+Jeu étiqueté complet (ddi_labels.csv),231553
+Paires avec caractéristiques pour les deux médicaments,158451
+Lignes de la matrice X_pairs.npz,158451

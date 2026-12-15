@@ -1,0 +1,7 @@
+colonne,type,valeurs_distinctes,manquantes_%,exemple
+DDInterID_A,str,1770,0.0,DDInter1263
+Drug_A,str,1770,0.0,Naltrexone
+DDInterID_B,str,1858,0.0,DDInter1
+Drug_B,str,1858,0.0,Abacavir
+Level,str,4,0.0,Moderate
+atc_file,str,8,0.0,A

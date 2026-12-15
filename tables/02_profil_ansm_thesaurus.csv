@@ -1,0 +1,7 @@
+colonne,type,valeurs_distinctes,manquantes_%,exemple
+main,str,616,0.0,ABATACEPT
+plus,str,630,0.0,ANTI-TNF ALPHA
+sev_text,str,13,0.0,Association DECONSEILLEE
+mechanism,str,1181,0.0,Majoration de l’immunodépression.
+conduct,str,637,45.2,
+page,int64,261,0.0,3

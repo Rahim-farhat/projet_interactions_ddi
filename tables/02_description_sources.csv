@@ -1,0 +1,6 @@
+jeu,lignes,colonnes,attributs
+ansm_thesaurus,3216,6,"main, plus, sev_text, mechanism, conduct, page"
+ddinter,222383,6,"DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level, atc_file"
+oms_atc,7536,6,"atc_code, atc_name, ddd, uom, adm_r, note"
+ddinter_xrefs,1972,4,"ddinter, drugbank, chembl, pubchem"
+drugbank_smiles,1706,2,"drug_id, smiles"

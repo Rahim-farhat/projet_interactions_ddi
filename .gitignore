@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# recréés automatiquement par les scripts (common.load_X) ou le notebook 03
+data/processed/X_pairs.npz
+# probabilités intermédiaires produites par classic.py / dl_models.py
+resultats/*.npy

@@ -1,0 +1,5 @@
+colonne,type,valeurs_distinctes,manquantes_%,exemple
+ddinter,int64,1972,0.0,1
+drugbank,str,1833,0.0,DB01048
+chembl,str,1399,23.3,CHEMBL1380
+pubchem,str,1408,22.9,441300

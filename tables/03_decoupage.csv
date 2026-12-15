@@ -1,0 +1,7 @@
+split_random,test,test,train,train
+split_cold,test,train,test,train
+label,,,,
+aucune,4329,11108,17215,44532
+majeure,936,2471,3924,9703
+mineure,533,1674,2225,6602
+modérée,3141,7499,12227,30332

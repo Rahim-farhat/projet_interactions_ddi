@@ -1,0 +1,15 @@
+dimension,source,problème,ampleur,traitement (notebook 03)
+Unicité,DDInter,"Même paire répétée (plusieurs fichiers ATC ou ordre B, A)","62,148 lignes sur 222,383","Paire canonique (A, B triés) puis dédoublonnage"
+Unicité,DDInter,Paire d'un médicament avec lui-même,0,Supprimée le cas échéant
+Cohérence,DDInter,Niveaux différents pour une même paire,0 paires,Niveau le plus grave conservé
+Cohérence,DDInter,Identifiant DDInter associé à plusieurs noms,0,Un nom par identifiant
+Complétude,DDInter,Niveau « Unknown »,18.6% des paires,"Exclu, sauf si l'ANSM note la paire"
+Couverture,DDInter,"Médicaments hors des 8 groupes ATC téléchargeables (ex. C, N)",47% des médicaments,Paires « aucune » tirées seulement là où DDInter couvre
+Validité,ANSM,Interactions à plusieurs niveaux selon la dose ou le patient,133 interactions,"Niveau attribué aux substances citées, sinon le plus grave"
+Granularité,ANSM,Interactions décrites au niveau d'une classe,52% des lignes,Développement en paires de substances
+Validité,ANSM,"Entités non médicamenteuses (alcool, pamplemousse)",58 lignes,Alcool → éthanol ; aliments exclus
+Cohérence,ANSM,"Noms français, formes inversées (« VALPROÏQUE (ACIDE) »)",616 titres,Normalisation puis correspondance avec les noms anglais
+Actualité,ANSM,Thésaurus figé (dernière version),15/09/2023,Limite signalée
+Unicité,OMS ATC,Substances avec plusieurs codes ATC,439,Tous les codes conservés
+Unicité,DDInter → DrugBank,Identifiants DDInter partageant le même identifiant DrugBank,250,Fusionnés en un seul médicament
+Complétude,DrugBank,Médicaments DDInter sans structure (biomédicaments…),31% des identifiants,Pas d'empreinte chimique : exclus de la matrice
